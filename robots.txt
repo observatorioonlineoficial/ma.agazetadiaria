@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ma.agazetadiaria.com.br/sitemap.xml
+Sitemap: https://ma.agazetadiaria.com.br/sitemap.xml
